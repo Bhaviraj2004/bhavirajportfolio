@@ -473,6 +473,17 @@ button {
   .nav {
     padding: 16px 0;
   }
+  .nav-inner {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .brand {
+    font-size: 13px;
+  }
+  .talk {
+    padding: 8px 12px;
+    font-size: 11px;
+  }
   .nav-links {
     display: none;
   }
@@ -483,7 +494,7 @@ button {
     padding: 130px 0 50px;
   }
   .hero-title {
-    font-size: clamp(61px, 18vw, 110px);
+    font-size: clamp(45px, 14vw, 110px);
   }
   .hero-title .indent {
     padding-left: 0;
@@ -508,7 +519,7 @@ button {
     margin-bottom: 45px;
   }
   .section-title {
-    font-size: 64px;
+    font-size: clamp(40px, 10vw, 64px);
   }
   .project {
     grid-template-columns: 1fr;
@@ -520,7 +531,7 @@ button {
     position: static;
   }
   .project h3 {
-    font-size: 54px;
+    font-size: clamp(32px, 8vw, 54px);
   }
   .visual {
     aspect-ratio: 1/1;
@@ -528,6 +539,9 @@ button {
   .experience {
     grid-template-columns: 1fr;
     gap: 45px;
+  }
+  .role h3 {
+    font-size: clamp(28px, 8vw, 38px);
   }
   .stack-row {
     grid-template-columns: 1fr;
@@ -652,6 +666,7 @@ button {
   padding: 40px;
   border-radius: 8px;
   text-align: center;
+  width: 90vw;
   max-width: 400px;
   transform: translateY(20px);
   animation: slideUp 0.3s forwards;

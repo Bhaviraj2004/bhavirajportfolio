@@ -175,11 +175,6 @@ export function getUserEmailTemplate(name: string, email: string, message: strin
           
           <div class="footer">
             <div class="footer-name">${yourName}</div>
-            <div class="footer-links">
-              <a href="#">Privacy Policy</a>
-              <a href="#">Terms of Service</a>
-              <a href="#contact">Contact Support</a>
-            </div>
             <div class="copyright">
               © ${new Date().getFullYear()} ${yourName}. All rights reserved.
             </div>
