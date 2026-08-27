@@ -8,7 +8,7 @@ export default function About() {
   useEffect(() => {
     const ctx = gsap.context(() => {
       gsap.from(".statement-word", {
-        scrollTrigger: { trigger: ".statement", start: "top 75%" },
+        scrollTrigger: { trigger: ref.current, start: "top 75%" },
         y: 70,
         opacity: 0,
         duration: 0.8,

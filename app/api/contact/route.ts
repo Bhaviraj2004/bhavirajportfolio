@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
+import { getOwnerEmailTemplate } from "@/lib/emails/ownerTemplate";
+import { getUserEmailTemplate } from "@/lib/emails/userTemplate";
 
 export async function POST(req: Request) {
   try {
@@ -26,15 +28,15 @@ export async function POST(req: Request) {
       from: process.env.EMAIL_USER,
       to: "bhaviraj439@gmail.com", // Your email
       subject: `New Contact Form Submission from ${name}`,
-      text: `You have received a new message from your portfolio contact form.\n\nName: ${name}\nEmail: ${email}\nMessage:\n${message}`,
+      html: getOwnerEmailTemplate(name, email, message),
     };
 
     // Thank you email to the user who filled the form
     const mailToUser = {
       from: process.env.EMAIL_USER,
       to: email,
-      subject: `Thank you for reaching out, ${name}!`,
-      text: `Hi ${name},\n\nThank you for reaching out to me. I have received your message and will get back to you as soon as possible.\n\nHere is a copy of your message:\n"${message}"\n\nBest regards,\nBhaviraj Chundawat`,
+      subject: `Thanks for Reaching Out!`,
+      html: getUserEmailTemplate(name, email, message),
     };
 
     // Send both emails
