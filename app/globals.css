@@ -709,3 +709,136 @@ button {
     transform: translateY(0);
   }
 }
+
+/* Google Translate Overrides */
+.skiptranslate iframe,
+.goog-te-banner-frame.skiptranslate,
+#goog-gt-tt,
+.goog-te-spinner-pos,
+.goog-te-spinner-animation,
+.goog-tooltip,
+.goog-tooltip:hover,
+.VIpgJd-Zvi9od-aZ2wEe-wvrH-eb,
+.VIpgJd-Zvi9od-ORHb-OEVmcd,
+#goog-gt-vt,
+body > .skiptranslate {
+  display: none !important;
+}
+
+body {
+  top: 0px !important;
+}
+
+/* Language Switcher Component */
+.lang-switcher-container {
+  position: relative;
+  font: 12px "DM Mono", monospace;
+}
+
+.lang-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 10px 15px;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.lang-btn:hover {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+.lang-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  width: 220px;
+  z-index: 1000;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Custom scrollbar for dropdown list */
+.lang-list::-webkit-scrollbar {
+  width: 6px;
+}
+.lang-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.lang-list::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 10px;
+}
+.lang-list::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
+
+.lang-search {
+  padding: 10px;
+  border-bottom: 1px solid var(--line);
+  background: var(--card);
+  z-index: 2;
+}
+
+.lang-search input {
+  width: 100%;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  color: var(--fg);
+  padding: 8px 10px;
+  border-radius: 4px;
+  font: inherit;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.lang-search input:focus {
+  border-color: var(--muted);
+}
+
+.lang-list {
+  display: flex;
+  flex-direction: column;
+  padding: 5px;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.lang-item {
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: 0.2s;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 4px;
+  color: var(--muted);
+}
+
+.lang-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--fg);
+}
+
+.lang-item.active {
+  color: var(--accent);
+  background: rgba(217, 255, 88, 0.05);
+}
+
+@media (max-width: 800px) {
+  .mobile-hidden {
+    display: none;
+  }
+  .lang-btn {
+    padding: 8px 12px;
+  }
+}

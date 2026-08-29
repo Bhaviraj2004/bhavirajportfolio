@@ -1,5 +1,7 @@
 "use client";
 import { ArrowUpRight } from "lucide-react";
+import LanguageSwitcher from "./LanguageSwitcher";
+
 export default function Nav() {
   return (
     <header className="nav">
@@ -14,8 +16,9 @@ export default function Nav() {
           <a href="#lab">04 LAB</a>
         </nav>
         <div style={{ display: "flex", gap: "12px", alignItems: "center" }}>
+          <LanguageSwitcher />
           <a
-            className="talk"
+            className="talk mobile-hidden"
             href="https://drive.google.com/file/d/1DqYdb-gkLTHXEzerJ6N4PLOrfJM77fcL/view?usp=sharing"
             target="_blank"
             rel="noreferrer"
