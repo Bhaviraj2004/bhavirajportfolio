@@ -167,6 +167,14 @@ export default function LanguageSwitcher() {
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
+  // Clear search input smoothly when dropdown closes
+  useEffect(() => {
+    if (!isOpen) {
+      const timer = setTimeout(() => setSearch(""), 200); // Wait for close animation
+      return () => clearTimeout(timer);
+    }
+  }, [isOpen]);
+
   const changeLanguage = (langCode: string) => {
     if (langCode === currentLang) {
       setIsOpen(false);
