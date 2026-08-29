@@ -36,13 +36,13 @@ export const roles = [
   },
   {
     year: "2025",
-    role: "Full Stack Developer Intern",
+    role: "Full Stack Developer Former",
     company: "Quicko Infosoft Private Limited",
     desc: "Built core modules for the Quicko Pro tax platform, including My Account and Rating APIs, while improving UI consistency, stability and production workflows.",
   },
   {
     year: "2024",
-    role: "Full Stack Developer Intern",
+    role: "Full Stack Developer Former",
     company: "Technology Twist",
     desc: "Developed full-stack applications using React, Node.js, Express, MongoDB and EJS with REST APIs, authentication and MVC architecture.",
   },
